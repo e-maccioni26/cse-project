@@ -1,0 +1,210 @@
+@media screen and (max-width: 768px) {
+    /* Grille du header : 1 colonne */
+    .grid-header {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    /* Le logo conserve sa position absolue, mais on peut le réduire si besoin */
+    .logo {
+      width: 115px; 
+      top: 10px;
+      left: 10px;
+    }
+  
+    /* Container full width sur mobile */
+    .container {
+      max-width: 100% !important;
+      padding: 0 15px;
+    }
+  
+    /* Grille principale : 1 colonne */
+    .grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    /* Cartes à droite en 1 colonne */
+    .card-right-content-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    /* Sur mobile, l'image au-dessus du texte pour chaque carte */
+    .card-right-content {
+      flex-direction: column; 
+    }
+  
+    .image-wrapper {
+      width: 100%;
+      height: auto;
+    }
+
+    .m-top-header{
+      margin-top: 0;
+      padding: 10px;
+      top: -70px;
+      position: relative;
+    }
+  
+    .image-wrapper img {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .tab{
+      justify-content: flex-start!important;
+    }
+  
+    .content-card {
+      width: 100%;
+      padding: 16px;
+    }
+  
+    /* Section2 en 1 colonne */
+    .grid-section2 {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    /* Ajustement de la taille des titres */
+    .h1 {
+      font-size: 28px;
+    }
+    #h3-section2 {
+      font-size: 24px;
+    }
+    #h4-section2 {
+      font-size: 16px;
+    }
+  
+    /* Réduction des marges */
+    .m-bottom-header,
+    .m-top-header {
+      margin-bottom: 30px !important;
+    }
+
+    .mobile-flex{
+      flex-direction: column;
+      padding: 25px;
+    }
+
+    .m-bottom{
+      margin-bottom: 60px!important;
+    }
+
+    .img-mobile-none{
+      display: block!important;
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .none-mobile{
+      display: none!important;
+    }
+  
+    /* Suppression de l’ombre sur l’image si tu veux */
+    .img-section2 {
+      box-shadow: none;
+      border-radius: 6px;
+    }
+
+    .pm{
+      padding: 15px;
+    }
+  
+    /* Section3 auto-height + padding */
+    .section3 {
+      height: auto;
+      padding: 30px 0;
+    }
+  
+    /* Ajustement du padding dans les cartes */
+    .card-content,
+    .content-card {
+      padding: 16px;
+    }
+  
+    /* Correction de la marge top si besoin */
+    .img-section3 {
+      margin-top: 0;
+    }
+    .img-section3 img {
+      width: 100%;
+      height: auto;
+    }
+
+    .last-bloc{
+      flex-direction: column;
+    }
+
+    #br{
+      display: block;
+    }
+
+    .br{
+      text-align: start!important;
+      margin-top: 60px;
+    }
+
+    .size-img {
+      width: 100%;
+      height: 270px;
+    }
+
+    .span-icones{
+      position: absolute;
+      top: 210px;
+      left: 20px;
+      right: 10px;
+    }
+
+    .span-styles span{
+      font-size: 12px;
+    }
+
+    .span-styles{
+      padding: 4px 10px 4px 4px;
+      gap: 9px;
+      border-radius: 9px;
+      height: 38px;
+    }
+
+    .span-styles img{
+      width: 32px;
+    }
+
+    .bienvenue-span{
+      top: 270px;
+      left: 95px;
+    }
+
+    .display-img{
+      display: block;
+    }
+
+    .display{
+      display: none;
+    }
+
+    #mentions{
+      padding: 30px;
+      background-color: rgb(246, 246, 246);
+    }
+    
+    .mentions-p{
+      font-size: 14px;
+    }
+
+  }
+
+/* Optionnel : petite cohérence de padding sur mobile */
+@media (max-width: 576px) {
+  .card-left, .card-right {
+    padding: 1.5rem;
+  }
+}
+
+  

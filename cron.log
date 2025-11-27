@@ -1,0 +1,31 @@
+PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'cse_enrol.companies' doesn't exist in /volume1/web/cse-enrol/cron_j7.php:6
+Stack trace:
+#0 /volume1/web/cse-enrol/cron_j7.php(6): PDO->query('\n    SELECT * F...')
+#1 {main}
+  thrown in /volume1/web/cse-enrol/cron_j7.php on line 6
+
+Fatal error: Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'cse_enrol.companies' doesn't exist in /volume1/web/cse-enrol/cron_j7.php:6
+Stack trace:
+#0 /volume1/web/cse-enrol/cron_j7.php(6): PDO->query('\n    SELECT * F...')
+#1 {main}
+  thrown in /volume1/web/cse-enrol/cron_j7.php on line 6
+PHP Warning:  require_once(/volume1/web/cse-enrol/../config/config.php): failed to open stream: No such file or directory in /volume1/web/cse-enrol/cron_j7.php on line 2
+
+Warning: require_once(/volume1/web/cse-enrol/../config/config.php): failed to open stream: No such file or directory in /volume1/web/cse-enrol/cron_j7.php on line 2
+PHP Fatal error:  require_once(): Failed opening required '/volume1/web/cse-enrol/../config/config.php' (include_path='.:/usr/share/pear') in /volume1/web/cse-enrol/cron_j7.php on line 2
+
+Fatal error: require_once(): Failed opening required '/volume1/web/cse-enrol/../config/config.php' (include_path='.:/usr/share/pear') in /volume1/web/cse-enrol/cron_j7.php on line 2
+[2025-11-22 19:18:55] === Début CRON J+7 ===
+[2025-11-22 19:18:55] 1 email(s) J+7 à envoyer.
+[2025-11-22 19:18:57] ✔ Mail J+7 envoyé à emacc1000@gmail.com
+[2025-11-22 19:18:57] === Fin CRON J+7 ===
+[2025-11-23 00:05:02] === Début CRON J+7 ===
+[2025-11-23 00:05:02] Aucun email J+7 à envoyer.
+[2025-11-24 00:05:02] === Début CRON J+7 ===
+[2025-11-24 00:05:02] Aucun email J+7 à envoyer.
+[2025-11-25 00:05:02] === Début CRON J+7 ===
+[2025-11-25 00:05:02] Aucun email J+7 à envoyer.
+[2025-11-26 00:05:02] === Début CRON J+7 ===
+[2025-11-26 00:05:02] Aucun email J+7 à envoyer.
+[2025-11-27 00:05:02] === Début CRON J+7 ===
+[2025-11-27 00:05:03] Aucun email J+7 à envoyer.
